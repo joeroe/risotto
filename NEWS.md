@@ -1,5 +1,7 @@
 # risotto (development version)
 
+# risotto 0.6.0
+
 * Fixed compatibility with Hugo 0.173.2 by replacing deprecated language and page APIs (#103)
   * The minimum supported Hugo version is now 0.158.0.
 * Added support for installation as a [Hugo module](https://gohugo.io/hugo-modules/use-modules/) (#102, thanks @das-kaesebrot)
