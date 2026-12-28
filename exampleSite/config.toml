@@ -3,9 +3,8 @@ theme = "risotto"
 title = "risotto demo"
 author = "Joe Roe"
 copyright = "© [Joe Roe](https://joeroe.io) & [risotto contributors](https://github.com/joeroe/risotto/graphs/contributors)."
-languageCode = "en"
+locale = "en"
 DefaultContentLanguage = "en"
-enableInlineShortcodes = true
 # prevent build failures when using Hugo's Instagram shortcode due to deprecated Instagram API.
 # See https://github.com/gohugoio/hugo/issues/7228#issuecomment-714490456
 ignoreErrors = ["error-remote-getjson"]
@@ -76,6 +75,9 @@ unsafe = true
     startLevel = 2
     endLevel   = 3
     ordered    = true
+
+[security]
+  enableInlineShortcodes = true
 
 [privacy]
 

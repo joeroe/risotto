@@ -1,6 +1,5 @@
 <p>
-    {{ $siteLanguages := .Site.Languages }}
-    {{ $pageLang := .Page.Lang }}
+    {{ $pageLang := .Page.Language.Name }}
     
     {{ $currentPage := . }}
     {{ $pageName := "" }}
@@ -11,18 +10,12 @@
     {{ end }}
     
     {{ range .Page.AllTranslations }}
-      {{ $translation := .}}
-      {{ range $siteLanguages }}
-          {{ if eq $translation.Lang .Lang }}
-            {{ $selected := false }}
-            {{ if eq $pageLang .Lang }}
-                <br/><span class="active">$ echo $LANG<br/><b>{{ .LanguageName }}</b></span><br/>
+        {{ if eq $pageLang .Language.Name }}
+            <br/><span class="active">$ echo $LANG<br/><b>{{ .Language.Label }}</b></span><br/>
 
-            {{ else }}
-                <br/><a href="{{ $translation.Permalink }}">export LANG={{ .LanguageName }}; ./{{ $pageName }}</a><br/>
-            {{ end }}
-          {{ end }}
-      {{ end }}
+        {{ else }}
+            <br/><a href="{{ .Permalink }}">export LANG={{ .Language.Label }}; ./{{ $pageName }}</a><br/>
+        {{ end }}
     {{ end }}
 </p>
 <br /><br />
