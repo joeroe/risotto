@@ -2,6 +2,7 @@
 
 * Fixed compatibility with Hugo 0.173.2 by replacing deprecated language and page APIs (#103)
   * The minimum supported Hugo version is now 0.158.0.
+* Added support for installation as a [Hugo module](https://gohugo.io/hugo-modules/use-modules/) (#102, thanks @das-kaesebrot)
 * Bundled CSS via Hugo asset pipeline to reduce render-blocking requests (#99, thanks @0xDedSec42)
   * **Breaking change:** Custom CSS must now be placed in `assets/css/custom.css` instead of `static/css/custom.css`
 * Added [Catppuccin](https://github.com/catppuccin/catppuccin) colour schemes: `catppuccin-latte`, `catppuccin-frappe`, `catppuccin-macchiato` and `catppuccin-mocha` (thanks @cmyksoda, #100)
